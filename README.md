@@ -21,4 +21,4 @@ Python · NumPy · pandas · scikit-learn · Keras / TensorFlow · MNE · SciPy 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-badawi-50b7b1262) · mohamed.badawi0524@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mohamed-badawi-ia) · mohamed.badawi0524@gmail.com
