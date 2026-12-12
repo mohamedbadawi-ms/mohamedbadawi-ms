@@ -1,16 +1,24 @@
-## Hi there 👋
+# Mohamed Badawi
 
-<!--
-**mohamedbadawi-ms/mohamedbadawi-ms** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Élève ingénieur en dernière année du cycle Informatique et Santé de l'EPISEN (Université Paris-Est Créteil), spécialité IA.
 
-Here are some ideas to get you started:
+Je cherche un **stage de fin d'études de 6 mois en data science, machine learning ou IA, à partir de mars 2027**, en Île-de-France.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ce qui m'intéresse : les signaux biomédicaux, le deep learning embarqué, et surtout vérifier ce qu'un modèle apprend vraiment, pas seulement son score.
+
+## Projets
+
+| Projet | Ce que j'ai fait | Outils |
+|---|---|---|
+| [Reproduction critique d'une étude EEG/ECG](https://github.com/mohamedbadawi-ms/r7-sopmd) | Partie technique d'un projet à 3 : reproduction partielle d'un classifieur d'immersion publié, validation croisée par sujet, expériences pré-enregistrées, mise en évidence d'un biais temporel du protocole | Python, MNE, scikit-learn, pytest |
+| [Téléconsultation](https://github.com/mohamedbadawi-ms/teleconsultation) | Authentification JWT, dossier patient HL7 FHIR, prise de rendez-vous (projet en équipe) | JavaScript, API, JWT, HL7 FHIR |
+
+Stage à l'USTH (Hanoï, 2026) : régulateur de vitesse adaptatif sur véhicules autonomes miniatures, LSTM et YOLOv4-tiny sur Jetson Nano.
+
+## Outils
+
+Python · NumPy · pandas · scikit-learn · Keras / TensorFlow · MNE · SciPy · pytest · Git · Linux · MATLAB
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-badawi-50b7b1262) · mohamed.badawi0524@gmail.com
